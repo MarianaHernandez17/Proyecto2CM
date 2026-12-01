@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">AppZelda</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome, traveler</string>
+    <string name="login_subtitle">Sign in to open the Compendium</string>
+    <string name="email_label">Email</string>
+    <string name="password_label">Password</string>
+    <string name="login_button">Sign in</string>
+    <string name="show_password">Show password</string>
+    <string name="hide_password">Hide password</string>
+    <string name="error_email_empty">Enter your email</string>
+    <string name="error_email_invalid">Enter a valid email address</string>
+    <string name="error_password_empty">Enter your password</string>
+    <string name="error_invalid_credentials">Incorrect email or password</string>
+
+    <!-- Home -->
+    <string name="home_title">Hyrule Compendium</string>
+    <string name="home_subtitle">Choose a category to explore</string>
+    <string name="category_creatures">Creatures</string>
+    <string name="category_equipment">Equipment</string>
+    <string name="category_materials">Materials</string>
+    <string name="category_monsters">Monsters</string>
+    <string name="category_treasure">Treasure</string>
+
+    <!-- List / detail -->
+    <string name="back">Back</string>
+    <string name="retry">Try again</string>
+    <string name="empty_list">No entries found</string>
+    <string name="entry_image_description">Image of %1$s</string>
+    <string name="detail_category">Category</string>
+    <string name="detail_description">Description</string>
+    <string name="detail_locations">Common locations</string>
+    <string name="no_description">No description available</string>
+    <string name="no_locations">Unknown locations</string>
+
+    <!-- Errors -->
+    <string name="error_no_connection">No internet connection. Check your network and try again.</string>
+    <string name="error_server">The Compendium is not responding right now. Try again later.</string>
+    <string name="error_unknown">Something went wrong. Please try again.</string>
+
+    <string name="search_hint">Search by name</string>
+    <string name="clear_search">Clear search</string>
+    <string name="no_results">No entries match your search</string>
+</resources>
